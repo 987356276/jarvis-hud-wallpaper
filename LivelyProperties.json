@@ -1,0 +1,5 @@
+{
+  "glowLevel": { "text": "辉光强度", "type": "slider", "value": 1.0, "min": 0.2, "max": 1.6, "step": 0.1 },
+  "ambientSound": { "text": "环境音", "type": "checkbox", "value": false },
+  "deepseekKey": { "text": "DeepSeek API Key（填入后 Jarvis 实时联网回答）", "type": "textbox", "value": "" }
+}
